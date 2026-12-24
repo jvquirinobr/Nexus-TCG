@@ -168,7 +168,7 @@
     }
   },
   "cards": {
-    "dataUrl": "https://i.pinimg.com/736x/72/4b/f6/724bf6d03df600ae10587f0991eee070.jpg",
-    "cardBack": "https://raw.githubusercontent.com/jvquirinobr/Nexus-TCG/refs/heads/main/cards.json"
+    "dataUrl": "https://raw.githubusercontent.com/jvquirinobr/Nexus-TCG/refs/heads/main/cards.json",
+    "cardBack": "https://i.pinimg.com/736x/72/4b/f6/724bf6d03df600ae10587f0991eee070.jpg"
   }
 }
