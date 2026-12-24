@@ -1,0 +1,174 @@
+{
+  "name": "Meu Card Game",
+  "cardRotation": 90,
+  "deckBuilding": {
+    "mainFilters": [
+      "type",
+      "cost",
+      "color"
+    ],
+    "formats": [
+      {
+        "title": "Padrão",
+        "gameplay": "Padrao",
+        "deckRuleset": "Padrao",
+        "customCategories": [
+          "Deck_Extra"
+        ]
+      }
+    ],
+    "deckRulesets": {
+      "Padrao": {
+        "general": {
+          "min": 50,
+          "max": 60,
+          "maxPerCard": 4
+        },
+        "categories": [
+          {
+            "category": "Deck_Extra",
+            "ignoreTotalCount": true
+          }
+        ]
+      }
+    }
+  },
+  "gameplay": {
+    "Padrao": {
+      "mulligan": {
+        "startingHandSize": 7,
+        "mulliganCount": {
+          "max": 1
+        },
+        "mulliganCycle": {
+          "steps": [
+            "toBottom",
+            "draw"
+          ],
+          "selectionRange": {
+            "min": 7
+          }
+        }
+      },
+      "newTurn": {
+        "drawOnStart": false,
+        "drawPerTurn": 1
+      },
+      "countersStartingValues": [
+        10
+      ],
+      "sections": {
+        "layout": {
+          "direction": "row",
+          "content": [
+            {
+              "section": "Deck_Extra",
+              "style": {
+                "width": "12%"
+              }
+            },
+            {
+              "direction": "column",
+              "content": [
+                {
+                  "section": "Vanguarda"
+                },
+                {
+                  "section": "Retaguarda"
+                }
+              ],
+              "style": {
+                "width": "55%"
+              }
+            },
+            {
+              "direction": "column",
+              "content": [
+                {
+                  "direction": "row",
+                  "content": [
+                    {
+                      "section": "Dia",
+                      "style": {
+                        "width": "33%"
+                      }
+                    },
+                    {
+                      "section": "Tarde",
+                      "style": {
+                        "width": "33%"
+                      }
+                    },
+                    {
+                      "section": "Noite",
+                      "style": {
+                        "width": "33%"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "section": "Zona_de_Eventos"
+                }
+              ],
+              "style": {
+                "width": "33%"
+              }
+            }
+          ]
+        },
+        "sectionsDict": {
+          "Deck_Extra": {
+            "isHidden": "yes",
+            "height": 20,
+            "alignment": "DECK",
+            "displayedTitle": "Deck Extra"
+          },
+          "Vanguarda": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Vanguarda"
+          },
+          "Retaguarda": {
+            "isHidden": "yes",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Retaguarda"
+          },
+          "Dia": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Dia"
+          },
+          "Tarde": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Tarde"
+          },
+          "Noite": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Noite"
+          },
+          "Zona_de_Eventos": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "displayedTitle": "Zona de Eventos"
+          }
+        },
+        "categoriesAlreadyOnBoard": [
+          "Deck_Extra->Deck_Extra"
+        ]
+      }
+    }
+  },
+  "cards": {
+    "dataUrl": "https://SEU-LINK/cards.json",
+    "cardBack": "https://SEU-LINK/verso.jpg"
+  }
+}
